@@ -1,66 +1,12 @@
-## Foundry
+1. DEPLOYMENT TASK:
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+Vega token id (Adress): 0xbB287d7E14fF8793324b443C34D59834Eee75134
 
-Foundry consists of:
+https://sepolia.etherscan.io/address/0xbB287d7E14fF8793324b443C34D59834Eee75134
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+Vote protocol id (Adress): 0x34d7EE22E765E991a563bf0B9ef933C6Bf369169 
 
-## Documentation
+https://sepolia.etherscan.io/address/0x34d7EE22E765E991a563bf0B9ef933C6Bf369169
 
-https://book.getfoundry.sh/
+2. For description of architecture see pdf file
 
-## Usage
-
-### Build
-
-```shell
-$ forge build
-```
-
-### Test
-
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
